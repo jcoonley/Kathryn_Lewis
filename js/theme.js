@@ -1,12 +1,17 @@
 // Theme Switcher Functionality
 document.addEventListener('DOMContentLoaded', function() {
     // Check for saved theme preference or use user's system preference
+    const savedTheme = localStorage.getItem('theme') || 
+                      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     
     // Apply the saved theme
     document.documentElement.setAttribute('data-theme', savedTheme);
     
     // Create and inject the theme selector UI
     createThemeSelector();
+    
+    // Initialize the theme switcher to be expandable/clickable
+    initThemeSwitcher();
     
     // For legacy compatibility (in case old toggle still exists)
     const themeToggle = document.getElementById('theme-toggle');
@@ -28,11 +33,12 @@ function createThemeSelector() {
         const themeSelector = document.createElement('div');
         themeSelector.className = 'theme-selector';
         themeSelector.innerHTML = `
-            <button class="theme-button">
+            <button class="theme-button" id="theme-dropdown-button">
                 <i class="fas fa-palette"></i>
                 <span class="theme-name">Theme</span>
+                <i class="fas fa-chevron-right theme-toggle-icon"></i>
             </button>
-            <div class="theme-dropdown">
+            <div class="theme-dropdown" id="theme-dropdown">
                 <div class="theme-option theme-light" data-theme="light">
                     <div class="theme-color"></div>
                     <span>Light</span>
@@ -54,18 +60,6 @@ function createThemeSelector() {
         const themeButton = themeSelector.querySelector('.theme-button');
         const themeDropdown = themeSelector.querySelector('.theme-dropdown');
         const themeOptions = themeSelector.querySelectorAll('.theme-option');
-        
-        // Toggle dropdown
-        themeButton.addEventListener('click', function() {
-            themeDropdown.classList.toggle('active');
-        });
-        
-        // Hide dropdown when clicking outside
-        document.addEventListener('click', function(e) {
-            if (!themeSelector.contains(e.target)) {
-                themeDropdown.classList.remove('active');
-            }
-        });
         
         // Theme selection
         themeOptions.forEach(option => {

@@ -8,12 +8,55 @@
     border-top: 1px solid var(--border-color);
 }
 
-.footer-content {
+/* Contact Call to Action at Top of Footer */
+.footer-cta {
+    background-color: var(--primary);
+    padding: 20px 0;
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.footer-cta h3 {
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+    color: white;
+}
+
+.footer-cta p {
+    margin-bottom: 15px;
+}
+
+.footer-cta .btn-group {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* Footer Grid Layout - Enhanced for better responsiveness */
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 30px;
     margin-bottom: 40px;
+    width: 100%;
+}
+
+/* Improve readability on smaller screens */
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 .footer-about, .footer-links, .footer-references, .footer-connect {
@@ -68,6 +111,26 @@
 .footer-references p {
     margin-bottom: 20px;
     line-height: 1.6;
+}
+
+.footer-references .btn {
+    margin-top: 15px;
+}
+
+/* Enhanced span element styling for better readability and accessibility */
+.footer-references .btn span {
+    display: inline-block;
+    position: relative;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    padding: 0.1rem 0;
+    transition: all 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .footer-references .btn span {
+        transition: none;
+    }
 }
 
 .social-icons {

@@ -7,9 +7,10 @@
     <meta name="description" content="About Kathryn Lewis - Innovation and transformation leader with 10+ years of experience in AI and technology.">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/piping.css">
     <link rel="stylesheet" href="css/footer-styles.css">
     <link rel="stylesheet" href="css/collapsible.css">
-    <link rel="stylesheet" href="css/piping.css">
+    <link rel="stylesheet" href="css/buttons.css">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,15 +23,30 @@
         <div class="container">
             <nav>
                 <div class="logo">
-                    <h2>Kathryn Lewis</h2>
-                    <p class="tagline">Blending Startup Agility with Corporate Discipline</p>
+                    <a href="index.html" class="logo-link">
+                        <h2>Kathryn Lewis</h2>
+                        <p class="tagline">Blending Startup Agility with Corporate Discipline</p>
+                    </a>
                 </div>
                 <ul class="nav-links">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html" class="active">About</a></li>
                     <li><a href="accomplishments.html">Accomplishments</a></li>
                     <li><a href="experience.html">Experience</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
                     <li><a href="contact.html">Contact</a></li>
+                    <li><a href="references.html">References</a></li>
+                    <li class="theme-selector">
+                        <button class="theme-button" id="theme-toggle" aria-label="Toggle theme">
+                            <i class="fas fa-paint-brush"></i> Theme
+                        </button>
+                        <div class="theme-options">
+                            <button class="theme-option" data-theme="light" aria-label="Switch to light theme">Light</button>
+                            <button class="theme-option" data-theme="dark" aria-label="Switch to dark theme">Dark</button>
+                            <button class="theme-option" data-theme="cosmic" aria-label="Switch to cosmic garden theme">Cosmic Garden</button>
+                        </div>
+                    </li>
                 </ul>
                 <div class="hamburger">
                     <span></span>
@@ -252,7 +268,15 @@
 
     <footer>
         <div class="container">
-            <div class="footer-content">
+            <div class="footer-cta">
+                <h3>Ready to Connect with Kathryn?</h3>
+                <p>Schedule a consultation, professional inquiry, or casual chat today.</p>
+                <div class="footer-cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Contact Me</a>
+                    <a href="https://calendly.com/kathryn-lewis" target="_blank" class="btn btn-secondary">Schedule a Meeting</a>
+                </div>
+            </div>
+            <div class="footer-grid">
                 <div class="footer-about">
                     <h3>Kathryn Lewis</h3>
                     <p>Blending Startup Agility with Corporate Discipline to Drive Scalable Growth</p>

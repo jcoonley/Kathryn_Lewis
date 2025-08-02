@@ -1,0 +1,122 @@
+/* Button Styles with Improved Span Handling */
+
+/* Base Button Styles */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    font-size: 1rem;
+    line-height: 1.5;
+    letter-spacing: 0.025em;
+    position: relative;
+    overflow: hidden;
+    /* Improve button semantics */
+    text-align: center;
+}
+
+/* Primary Button */
+.btn-primary {
+    background-color: var(--primary);
+    color: white;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(var(--primary-rgb), 0.25);
+}
+
+/* Secondary Button */
+.btn-secondary {
+    background-color: var(--secondary);
+    color: white;
+}
+
+.btn-secondary:hover, .btn-secondary:focus {
+    background-color: var(--secondary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(var(--secondary-rgb), 0.25);
+}
+
+/* Outline Buttons */
+.btn-outline {
+    background-color: transparent;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+}
+
+.btn-outline:hover, .btn-outline:focus {
+    background-color: var(--primary);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Button Groups */
+.btn-group, .footer-cta-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Improved span handling inside buttons */
+.btn span {
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+    transition: all 0.3s ease;
+    /* Improve text readability */
+    font-weight: 500;
+    letter-spacing: 0.01em;
+}
+
+/* Focus and keyboard navigation improvements */
+.btn:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.btn:focus:not(:focus-visible) {
+    outline: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .btn {
+        padding: 0.6rem 1.2rem;
+        font-size: 0.95rem;
+    }
+    
+    .btn-group, .footer-cta-buttons {
+        justify-content: center;
+    }
+}
+
+/* Button with icon */
+.btn-with-icon {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-with-icon span {
+    /* Ensure text doesn't wrap awkwardly next to icon */
+    white-space: nowrap;
+}
+
+.btn-with-icon i, .btn-with-icon svg {
+    font-size: 0.9em;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .btn, .btn span {
+        transition: none;
+    }
+}

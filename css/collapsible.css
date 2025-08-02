@@ -27,7 +27,6 @@
 }
 
 .collapsible-header.active i {
-    transform: rotate(180deg);
     background-color: var(--primary);
     color: white;
 }
