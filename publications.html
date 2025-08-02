@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publications | Kathryn Lewis</title>
+    <meta name="description" content="Kathryn Lewis's published works, articles, and thought leadership content.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/footer-styles.css">
+    <link rel="stylesheet" href="css/collapsible.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Publications page specific styles */
+        .publications-section {
+            padding: 80px 0;
+        }
+        
+        .publication-card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            box-shadow: 0 5px 15px var(--shadow);
+            padding: 30px;
+            margin-bottom: 40px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .publication-card:hover {
+            transform: translateY(-5px) translateZ(10px);
+            box-shadow: 0 15px 30px var(--shadow-hover);
+        }
+        
+        .book-cover {
+            max-width: 200px;
+            height: auto;
+            box-shadow: 0 5px 15px var(--shadow);
+            border-radius: 4px;
+            transition: transform 0.3s ease;
+        }
+        
+        .book-cover:hover {
+            transform: scale(1.05);
+        }
+        
+        .publication-flex {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+        
+        .publication-content {
+            flex: 1 1 60%;
+            min-width: 300px;
+        }
+        
+        .publication-image {
+            flex: 0 0 200px;
+        }
+        
+        .publication-excerpt {
+            margin-top: 20px;
+            padding: 20px;
+            background-color: var(--bg-secondary);
+            border-left: 3px solid var(--primary);
+            border-radius: 0 8px 8px 0;
+            position: relative;
+        }
+        
+        .publication-excerpt::before {
+            content: '"';
+            position: absolute;
+            top: 0;
+            left: 10px;
+            font-size: 60px;
+            line-height: 1;
+            color: var(--primary);
+            opacity: 0.2;
+        }
+        
+        .author-note {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: var(--bg-secondary);
+            border-radius: 8px;
+            font-style: italic;
+        }
+        
+        .author-note::before {
+            content: "Author's Note:";
+            display: block;
+            font-weight: 600;
+            margin-bottom: 10px;
+            font-style: normal;
+            color: var(--primary);
+        }
+        
+        .publication-meta {
+            display: flex;
+            gap: 15px;
+            margin: 15px 0;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        
+        .publication-meta span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .publication-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: var(--primary);
+            font-weight: 500;
+            text-decoration: underline;
+            transition: all 0.3s ease;
+        }
+        
+        .publication-link:hover {
+            color: var(--secondary);
+            transform: translateX(5px);
+        }
+
+        @media (max-width: 768px) {
+            .publication-flex {
+                flex-direction: column;
+            }
+            
+            .publication-image {
+                order: -1;
+                margin: 0 auto 20px;
+            }
+            
+            .publication-content {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <h2>Kathryn Lewis</h2>
+                    <p class="tagline">Blending Startup Agility with Corporate Discipline</p>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="accomplishments.html">Accomplishments</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="publications.html" class="active">Publications</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="theme-switch-wrapper">
+                    <label class="theme-switch" for="theme-toggle">
+                        <input type="checkbox" id="theme-toggle">
+                        <span class="slider">
+                            <i class="fas fa-sun icon"></i>
+                            <i class="fas fa-moon icon"></i>
+                        </span>
+                    </label>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="collapsible-header">Publications & Thought Leadership
+                <i class="fas fa-chevron-down"></i>
+            </h1>
+            <div class="collapsible-content open">
+                <p>Thought leadership on AI strategy, innovation management, and sustainable business transformation</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="publications-section">
+        <div class="container">
+            <h2 class="collapsible-header">Books & Major Publications
+                <i class="fas fa-chevron-down"></i>
+            </h2>
+            <div class="collapsible-content open">
+            <!-- Book Publication -->
+            <div class="publication-card">
+                <div class="publication-flex">
+                    <div class="publication-content">
+                        <h2><a href="references.html#books-google">Naked Value: Six Things Every Business Leader Needs to Know About Resources, Innovation & Competition</a></h2>
+                        <div class="publication-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 2015</span>
+                            <span><i class="fas fa-user"></i> Co-Author with Peter Senge (MIT) & J. Gopalakrishnan</span>
+                            <span><i class="fas fa-book"></i> Greenleaf Publishing</span>
+                            <span><i class="fas fa-globe"></i> Translated into 8 languages (50,000+ copies)</span>
+                        </div>
+                        <p>A groundbreaking exploration of how businesses can harness resource efficiency as a competitive advantage. This book provides a framework for understanding how resource constraints and innovation are reshaping the competitive landscape.</p>
+                        
+                        <div class="publication-excerpt">
+                            <p>"In today's world, competitive advantage is built on a company's ability to do more with less. The businesses that thrive are those that can deliver greater value while using fewer resources—or what we call 'naked value.' This approach isn't just environmentally responsible; it's economically imperative."</p>
+                        </div>
+                        
+                        <div class="author-note">
+                            <p>I co-authored this book after observing firsthand how the most innovative companies were fundamentally rethinking their relationship with resources. The principles outlined here have guided my work with Fortune 500 companies and formed the foundation of my approach to sustainable innovation. The book became particularly relevant as organizations began facing increasing pressure to reduce environmental impacts while maintaining profitability.</p>
+                        </div>
+                        
+                        <a href="https://books.google.com/books?id=nakdvalue" target="_blank" class="publication-link">View on Google Books <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="publication-image">
+                        <img src="images/naked-value-book.jpg" alt="Naked Value Book Cover" class="book-cover">
+                    </div>
+                </div>
+            </div>
+            
+            </div>
+            
+            <h2 class="collapsible-header">Articles & White Papers
+                <i class="fas fa-chevron-down"></i>
+            </h2>
+            <div class="collapsible-content open">
+            <!-- Article Publication -->
+            <div class="publication-card">
+                <div class="publication-flex">
+                    <div class="publication-content">
+                        <h2><a href="references.html#harvard-business-review">Ambidextrous Innovation: Balancing Exploration and Exploitation</a></h2>
+                        <div class="publication-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 2022</span>
+                            <span><i class="fas fa-globe"></i> Harvard Business Review (Digital)</span>
+                            <span><i class="fas fa-chart-line"></i> Featured in HBR's Innovation Spotlight</span>
+                        </div>
+                        <p>This article details my 12-week corporate innovation framework that achieved 90%+ partner satisfaction and generated $12M in new revenue streams across Fortune 500 clients.</p>
+                        
+                        <div class="publication-excerpt">
+                            <p>"Organizations must master both incremental innovation that improves existing offerings and disruptive innovation that creates entirely new markets. Our 12-week framework allows large enterprises to maintain the discipline of their core business while simultaneously adopting startup-like agility for exploring breakthrough innovations. This 'ambidextrous' approach has shown remarkable results across industries."</p>
+                        </div>
+                        
+                        <div class="author-note">
+                            <p>This article distills the methodology I developed while working with Fortune 500 clients to revitalize their innovation capabilities. The framework combines elements of design thinking, lean startup principles, and strategic portfolio management. What makes it unique is how it creates protected spaces for experimentation while maintaining accountability through clear metrics. Organizations implementing this approach have seen an average of 3x ROI on their innovation investments within the first year.</p>
+                        </div>
+                        
+                        <a href="https://hbr.org/2022/ambidextrous-innovation" target="_blank" class="publication-link">Read Full Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- White Paper -->
+            <div class="publication-card">
+                <div class="publication-flex">
+                    <div class="publication-content">
+                        <h2><a href="references.html#supply-chain-resilience">Supply Chain Resilience in the Age of Uncertainty</a></h2>
+                        <div class="publication-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 2022</span>
+                            <span><i class="fas fa-file-alt"></i> dMASS Research Publication</span>
+                            <span><i class="fas fa-industry"></i> Adopted by 5+ Fortune 500 companies</span>
+                            <span><i class="fas fa-dollar-sign"></i> $100M+ identified savings</span>
+                        </div>
+                        <p>A comprehensive analysis of how leading manufacturers are rebuilding their supply chains to withstand disruption while improving efficiency and sustainability.</p>
+                        
+                        <div class="publication-excerpt">
+                            <p>"The COVID-19 pandemic exposed the fragility of global supply chains optimized solely for cost efficiency. Our research with manufacturing leaders reveals a new model emerging—one that balances resilience, agility, and sustainability without sacrificing competitive advantage. The key is using AI-powered tools to continuously model scenarios and proactively adapt to changing conditions."</p>
+                        </div>
+                        
+                        <div class="author-note">
+                            <p>This white paper synthesized insights from my work with manufacturing clients who collectively identified over $100M in supply chain savings. What's most interesting is that the companies who achieved the greatest resilience also realized the most substantial cost savings—proving that these goals need not be in conflict. The framework introduced in this paper has been adopted by several Fortune 500 companies as part of their supply chain transformation strategies.</p>
+                        </div>
+                        
+                        <a href="https://dmass.com/whitepapers/supply-chain-resilience.pdf" target="_blank" class="publication-link">Download White Paper <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Kathryn Lewis</h3>
+                    <p>Blending Startup Agility with Corporate Discipline to Drive Scalable Growth</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="accomplishments.html">Accomplishments</a></li>
+                        <li><a href="experience.html">Experience</a></li>
+                        <li><a href="publications.html">Publications</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="references.html">References</a></li>
+                    </ul>
+                </div>
+                <div class="footer-references">
+                    <h3>References</h3>
+                    <p>View testimonials and recommendations from colleagues and industry leaders.</p>
+                    <a href="references.html" class="btn secondary-btn"><span>View References</span></a>
+                </div>
+                <div class="footer-connect">
+                    <h3>Connect</h3>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/kathrynlewis/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/kathrynmlewis" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://twitter.com/kathrynmlewis" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://medium.com/@kathrynmlewis" target="_blank" title="Medium"><i class="fab fa-medium"></i></a>
+                        <a href="https://www.instagram.com/kathrynmlewis/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:kathryn.m.lewis@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-contact">
+                    <span><i class="fas fa-map-marker-alt"></i> Austin, TX</span>
+                    <span><i class="fas fa-phone"></i> (512) 555-1234</span>
+                    <span><i class="fas fa-envelope"></i> kathryn.m.lewis@gmail.com</span>
+                </div>
+                <p>&copy; 2025 Kathryn Lewis. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/collapsible.js"></script>
+</body>
+</html>

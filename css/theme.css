@@ -1,0 +1,384 @@
+/* Theme Variables */
+:root {
+    /* Light Theme (Default) - Inspiring Professional Purple/Gold */
+    --primary: #7747c2; /* Rich purple - leadership, innovation */
+    --secondary: #9169ce; /* Lighter purple for accents */
+    --accent: #f2b844; /* Warm gold - achievement, trust */
+    --dark: #2e1a47; /* Deep purple - depth and sophistication */
+    --light: #f9f7fc; /* Light lavender - clean, minimalist */
+    --gray: #7a6a8a; /* Purple-tinted gray - balanced neutrality */
+    --bg-main: #ffffff;
+    --bg-secondary: #f9f7fc;
+    --text-main: #2e1a47;
+    --text-secondary: #7a6a8a;
+    --shadow: rgba(46, 26, 71, 0.1);
+    --shadow-hover: rgba(46, 26, 71, 0.2);
+    --card-bg: #ffffff;
+    --header-bg: rgba(255, 255, 255, 0.95);
+    --footer-bg: #2e1a47;
+    --footer-text: rgba(255, 255, 255, 0.85);
+    --theme-name: 'Light';
+    --company-hover: #f8eaff; /* Hover background for company buttons */
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --primary: #9c6eff;
+    --secondary: #7f4fd4;
+    --accent: #ffca3a;
+    --dark: #f0f0f0;
+    --light: #1c1428;
+    --gray: #bbacc7;
+    --bg-main: #1c1428;
+    --bg-secondary: #2a1c38;
+    --text-main: #f0f0f0;
+    --text-secondary: #bbacc7;
+    --shadow: rgba(0, 0, 0, 0.4);
+    --shadow-hover: rgba(0, 0, 0, 0.6);
+    --card-bg: #2a1c38;
+    --header-bg: rgba(28, 20, 40, 0.95);
+    --footer-bg: #160f1e;
+    --footer-text: rgba(255, 255, 255, 0.85);
+    --theme-name: 'Dark';
+    --company-hover: #3a2854; /* Hover background for company buttons */
+}
+
+/* Fun Theme - Cosmic Garden */
+[data-theme="cosmic"] {
+    --primary: #ff7eb6;
+    --secondary: #ff65a3;
+    --accent: #7afcff;
+    --dark: #352d59;
+    --light: #fef9ff;
+    --gray: #c7b8dd;
+    --bg-main: #fef9ff;
+    --bg-secondary: #f5e6ff;
+    --text-main: #352d59;
+    --text-secondary: #8c6ba6;
+    --shadow: rgba(255, 126, 182, 0.15);
+    --shadow-hover: rgba(255, 126, 182, 0.3);
+    --card-bg: #ffffff;
+    --header-bg: rgba(254, 249, 255, 0.95);
+    --footer-bg: #352d59;
+    --footer-text: rgba(255, 255, 255, 0.9);
+    --theme-name: 'Cosmic Garden';
+    --company-hover: #fff0f8; /* Hover background for company buttons */
+}
+
+/* Theme Transition */
+.theme-transition,
+.theme-transition *,
+.theme-transition *:before,
+.theme-transition *:after {
+    transition: all 0.5s ease-in-out !important;
+    transition-delay: 0 !important;
+}
+
+/* Theme Selector */
+.theme-selector {
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+    position: relative;
+}
+
+.theme-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 15px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    font-weight: 600;
+}
+
+.theme-button:hover {
+    background-color: var(--primary);
+    color: white;
+}
+
+.theme-button i {
+    margin-right: 5px;
+}
+
+.theme-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 5px 15px var(--shadow);
+    width: 180px;
+    z-index: 1000;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+.theme-dropdown.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(5px);
+}
+
+.theme-option {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.theme-option:hover {
+    background-color: var(--bg-secondary);
+}
+
+.theme-option.active {
+    background-color: var(--primary);
+    color: white;
+}
+
+.theme-color {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.theme-light .theme-color {
+    background: linear-gradient(135deg, #ffffff 0%, #f5f5f7 100%);
+    border: 1px solid #ddd;
+}
+
+.theme-dark .theme-color {
+    background: linear-gradient(135deg, #121212 0%, #1e1e1e 100%);
+    border: 1px solid #333;
+}
+
+.theme-cosmic .theme-color {
+    background: linear-gradient(135deg, #ff7eb6 0%, #7afcff 100%);
+    border: 1px solid #ff7eb6;
+}
+
+/* Theme switch - visible now */
+.theme-switch-wrapper {
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+    position: relative;
+    z-index: 1;
+}
+
+.theme-switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+}
+
+.theme-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* 3D Effects */
+.btn, 
+.expertise-card, 
+.stat-box, 
+.timeline-item, 
+.logo-placeholder,
+.accomplishment-card,
+.experience-item,
+.education-card,
+.highlight-box,
+.skill-category {
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Company Logo Hover Effects */
+.logo-placeholder, 
+.client-logo, 
+.company-button {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    background-color: var(--light);
+    border: 2px solid transparent;
+}
+
+.logo-placeholder:hover, 
+.client-logo:hover, 
+.company-button:hover {
+    transform: translateY(-8px) scale(1.03);
+    background-color: var(--company-hover);
+    border-color: var(--primary);
+    box-shadow: 0 10px 20px var(--shadow), 0 0 0 2px rgba(119, 71, 194, 0.1);
+    color: var(--primary);
+}
+
+/* 3D Hover Effects */
+.btn:hover, 
+.expertise-card:hover, 
+.stat-box:hover, 
+.logo-placeholder:hover,
+.accomplishment-card:hover,
+.education-card:hover,
+.highlight-box:hover {
+    transform: translateY(-5px) translateZ(10px);
+    box-shadow: 0 15px 30px var(--shadow-hover);
+}
+
+/* 3D Piping for Cards */
+.expertise-card::after,
+.accomplishment-card::after,
+.experience-item::after,
+.highlight-box::after,
+.education-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    border: 2px solid transparent;
+    border-image: linear-gradient(135deg, var(--primary), var(--accent)) 1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.expertise-card:hover::after,
+.accomplishment-card:hover::after,
+.experience-item:hover::after,
+.highlight-box:hover::after,
+.education-card:hover::after {
+    opacity: 0.5;
+}
+
+/* Enhanced Button Animations */
+.btn {
+    overflow: hidden;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.6s ease, height 0.6s ease;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.btn:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+.btn span {
+    position: relative;
+    z-index: 2;
+}
+
+/* Icon Animations */
+.social-icons a,
+.contact-icon,
+.expertise-card i {
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+                color 0.3s ease, 
+                background-color 0.3s ease;
+}
+
+.social-icons a:hover,
+.contact-icon:hover,
+.expertise-card:hover i {
+    transform: scale(1.2) translateZ(10px);
+    color: var(--accent);
+}
+
+/* Apply Global Theme Colors */
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+}
+
+header {
+    background-color: var(--header-bg);
+}
+
+footer {
+    background-color: var(--footer-bg);
+}
+
+.nav-links a {
+    color: var(--text-main);
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-main) 100%);
+}
+
+.expertise {
+    background-color: var(--bg-main);
+}
+
+.expertise-card, 
+.stat-box, 
+.accomplishment-card, 
+.experience-item,
+.education-card,
+.highlight-box {
+    background-color: var(--card-bg);
+    box-shadow: 0 5px 15px var(--shadow);
+}
+
+.form-control {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    border-color: var(--gray);
+}
+
+.form-control::placeholder {
+    color: var(--text-secondary);
+}
+
+/* Add pulsing animation for important elements */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(119, 71, 194, 0.4);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(119, 71, 194, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(119, 71, 194, 0);
+    }
+}
+
+.primary-btn {
+    animation: pulse 2s infinite;
+}
+
+/* Media queries for mobile responsiveness */
+@media (max-width: 576px) {
+    .theme-switch-wrapper {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+}

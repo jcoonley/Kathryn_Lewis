@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule a Chat | Kathryn Lewis</title>
+    <meta name="description" content="Schedule a meeting or consultation with Kathryn Lewis to discuss innovation, AI strategy, and business transformation.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/footer-styles.css">
+    <link rel="stylesheet" href="css/collapsible.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Flatpickr for Date Picker -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <style>
+        /* Schedule page specific styles */
+        .schedule-section {
+            padding: 80px 0;
+        }
+        
+        .schedule-container {
+            display: flex;
+            flex-direction: column;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .meeting-types {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .meeting-type {
+            flex: 1;
+            min-width: 250px;
+            max-width: 320px;
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px var(--shadow);
+            padding: 25px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid transparent;
+        }
+        
+        .meeting-type:hover {
+            transform: translateY(-5px) translateZ(10px);
+            box-shadow: 0 15px 30px var(--shadow-hover);
+            border-color: var(--primary);
+        }
+        
+        .meeting-type h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        
+        .meeting-type i {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: var(--primary);
+            display: block;
+        }
+        
+        .meeting-type p {
+            margin-bottom: 20px;
+            color: var(--text-secondary);
+        }
+        
+        .meeting-type .btn {
+            margin-top: auto;
+        }
+        
+        .meeting-duration {
+            display: inline-block;
+            background-color: var(--bg-secondary);
+            padding: 5px 12px;
+            border-radius: 20px;
+            margin-bottom: 15px;
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
+        
+        .calendly-inline-widget {
+            min-width: 320px;
+            height: 700px;
+            margin: 0 auto;
+        }
+        
+        .calendly-wrapper {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px var(--shadow);
+            padding: 20px;
+            margin-top: 30px;
+            transition: all 0.3s ease;
+        }
+        
+        .calendly-wrapper:hover {
+            transform: translateY(-5px) translateZ(10px);
+            box-shadow: 0 15px 30px var(--shadow-hover);
+        }
+        
+        .calendly-inline-widget {
+            height: 0;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            overflow: hidden;
+        }
+        
+        .calendly-inline-widget.active {
+            height: 700px;
+            opacity: 1;
+        }
+        
+        @media (max-width: 768px) {
+            .meeting-types {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .meeting-type {
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <h2>Kathryn Lewis</h2>
+                    <p class="tagline">Blending Startup Agility with Corporate Discipline</p>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="accomplishments.html">Accomplishments</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                    <li><a href="schedule.html" class="active">Schedule</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="references.html">References</a></li>
+                </ul>
+                <div class="theme-switch-wrapper">
+                    <label class="theme-switch" for="theme-toggle">
+                        <input type="checkbox" id="theme-toggle">
+                        <span class="slider">
+                            <i class="fas fa-sun icon"></i>
+                            <i class="fas fa-moon icon"></i>
+                        </span>
+                    </label>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="collapsible-header">Schedule a Chat
+                <i class="fas fa-chevron-down"></i>
+            </h1>
+            <div class="collapsible-content open">
+                <p>Book time with Kathryn to discuss innovation, AI, or your specific business challenges</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="schedule-section">
+        <div class="container">
+            <div class="schedule-container">
+                <h2 class="collapsible-header">Choose a Meeting Type
+                    <i class="fas fa-chevron-down"></i>
+                </h2>
+                <div class="collapsible-content open">
+                <p class="text-center">Select the option that best fits your needs</p>
+                
+                <div class="meeting-types">
+                    <div class="meeting-type" id="consultation-option">
+                        <i class="fas fa-briefcase"></i>
+                        <span class="meeting-duration">30 min</span>
+                        <h3>Professional Consultation</h3>
+                        <p>Discuss specific business challenges, AI implementation strategies, or innovation opportunities for your organization.</p>
+                        <button class="btn primary-btn" data-calendly-url="https://calendly.com/kathryn-lewis/professional-consultation"><span>Schedule</span></button>
+                    </div>
+                    
+                    <div class="meeting-type" id="inquiry-option">
+                        <i class="fas fa-lightbulb"></i>
+                        <span class="meeting-duration">45 min</span>
+                        <h3>Professional Inquiry</h3>
+                        <p>Explore potential collaborations, speaking engagements, advisory roles, or other professional opportunities.</p>
+                        <button class="btn primary-btn" data-calendly-url="https://calendly.com/kathryn-lewis/professional-inquiry"><span>Schedule</span></button>
+                    </div>
+                    
+                    <div class="meeting-type" id="chat-option">
+                        <i class="fas fa-coffee"></i>
+                        <span class="meeting-duration">20 min</span>
+                        <h3>Let's Chat</h3>
+                        <p>Connect for a casual conversation about technology, innovation, or other mutual interests.</p>
+                        <button class="btn primary-btn" data-calendly-url="https://calendly.com/kathryn-lewis/casual-chat"><span>Schedule</span></button>
+                    </div>
+                </div>
+                
+                <div id="calendly-wrapper" class="calendly-wrapper">
+                    <!-- Calendly inline widget begin -->
+                    <div class="calendly-inline-widget" id="calendly-container" data-url="">
+                    </div>
+                    <!-- Calendly inline widget end -->
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Kathryn Lewis</h3>
+                    <p>Blending Startup Agility with Corporate Discipline to Drive Scalable Growth</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="accomplishments.html">Accomplishments</a></li>
+                        <li><a href="experience.html">Experience</a></li>
+                        <li><a href="publications.html">Publications</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="references.html">References</a></li>
+                    </ul>
+                </div>
+                <div class="footer-references">
+                    <h3>References</h3>
+                    <p>View testimonials and recommendations from colleagues and industry leaders.</p>
+                    <a href="references.html" class="btn secondary-btn"><span>View References</span></a>
+                </div>
+                <div class="footer-connect">
+                    <h3>Connect</h3>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/kathrynlewis/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/kathrynmlewis" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://twitter.com/kathrynmlewis" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://medium.com/@kathrynmlewis" target="_blank" title="Medium"><i class="fab fa-medium"></i></a>
+                        <a href="https://www.instagram.com/kathrynmlewis/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:kathryn.m.lewis@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-contact">
+                    <span><i class="fas fa-map-marker-alt"></i> Austin, TX</span>
+                    <span><i class="fas fa-phone"></i> (512) 555-1234</span>
+                    <span><i class="fas fa-envelope"></i> kathryn.m.lewis@gmail.com</span>
+                </div>
+                <p>&copy; 2025 Kathryn Lewis. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/collapsible.js"></script>
+    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get all meeting type buttons
+            const meetingButtons = document.querySelectorAll('.meeting-type .btn');
+            const calendlyContainer = document.getElementById('calendly-container');
+            const calendlyWrapper = document.getElementById('calendly-wrapper');
+            
+            // Add click event to meeting type buttons
+            meetingButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Get the Calendly URL from the data attribute
+                    const calendlyUrl = this.getAttribute('data-calendly-url');
+                    
+                    // Highlight the selected meeting type
+                    meetingButtons.forEach(btn => {
+                        btn.closest('.meeting-type').classList.remove('active');
+                    });
+                    this.closest('.meeting-type').classList.add('active');
+                    
+                    // Set the URL in the container
+                    calendlyContainer.setAttribute('data-url', calendlyUrl);
+                    
+                    // Remove any existing Calendly embed
+                    while (calendlyContainer.firstChild) {
+                        calendlyContainer.removeChild(calendlyContainer.firstChild);
+                    }
+                    
+                    // Initialize Calendly with the selected URL
+                    calendlyContainer.classList.add('active');
+                    Calendly.initInlineWidget({
+                        url: calendlyUrl,
+                        parentElement: calendlyContainer,
+                        prefill: {},
+                        utm: {}
+                    });
+                    
+                    // Scroll to the Calendly widget
+                    calendlyWrapper.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                });
+            });
+            
+            // Make theme transitions apply to Calendly iframe when it loads
+            window.addEventListener('message', function(e) {
+                if (e.data.event && e.data.event.indexOf('calendly') === 0) {
+                    // When Calendly is loaded/embedded
+                    if (e.data.event === 'calendly.event_scheduled') {
+                        console.log('Meeting scheduled!', e.data);
+                    }
+                    
+                    // Apply theme transition class to iframe when it's loaded
+                    const calendlyIframe = document.querySelector('.calendly-inline-widget iframe');
+                    if (calendlyIframe) {
+                        calendlyIframe.classList.add('theme-transition');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>

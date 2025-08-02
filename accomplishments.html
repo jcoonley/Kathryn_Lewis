@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accomplishments | Kathryn Lewis</title>
+    <meta name="description" content="Kathryn Lewis's career accomplishments and impact across Fortune 500 companies and AI ventures.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/footer-styles.css">
+    <link rel="stylesheet" href="css/collapsible.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Additional styles for accomplishments page */
+        .accomplishment-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            padding: 30px;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .accomplishment-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .accomplishment-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, rgba(41, 98, 255, 0.1) 0%, rgba(255, 255, 255, 0) 70%);
+        }
+        
+        .accomplishment-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+        
+        .accomplishment-card h4 {
+            color: var(--dark);
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+        
+        .accomplishment-metric {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .impact-areas {
+            display: flex;
+            flex-wrap: wrap;
+            margin-top: 20px;
+            gap: 10px;
+        }
+        
+        .impact-tag {
+            background-color: var(--light);
+            color: var(--primary);
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        .funding-section {
+            background: linear-gradient(135deg, #f5f5f7 0%, #e8e8e8 100%);
+            padding: 80px 0;
+        }
+        
+        .awards-section {
+            padding: 80px 0;
+        }
+        
+        .award-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 30px;
+        }
+        
+        .award-icon {
+            margin-right: 20px;
+            font-size: 2rem;
+            color: var(--primary);
+        }
+        
+        .award-content h4 {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <h2>Kathryn Lewis</h2>
+                    <p class="tagline">Blending Startup Agility with Corporate Discipline</p>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="accomplishments.html" class="active">Accomplishments</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="collapsible-header">Accomplishments
+                <i class="fas fa-chevron-down"></i>
+            </h1>
+            <div class="collapsible-content open">
+                <p>Measurable business transformation through innovation strategy, AI implementation, and executive leadership</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="business-impact">
+        <div class="container">
+            <h2 class="collapsible-header">Business Impact
+                <i class="fas fa-chevron-down"></i>
+            </h2>
+            <div class="collapsible-content open">
+            <div class="accomplishment-grid">
+                <div class="accomplishment-card">
+                    <h3>Fortune 500 Client Transformation</h3>
+                    <h4>Manufacturing & Supply Chain</h4>
+                    <div class="accomplishment-metric">$100M+</div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam euismod metus vel odio finibus, sit amet dignissim nisl interdum.</p>
+                    <div class="impact-areas">
+                        <span class="impact-tag">Supply Chain</span>
+                        <span class="impact-tag">Cost Optimization</span>
+                        <span class="impact-tag">Process Innovation</span>
+                    </div>
+                </div>
+                
+                <div class="accomplishment-card">
+                    <h3>AI-Powered Platform Development</h3>
+                    <h4>dMASS Generative AI</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam euismod metus vel odio finibus, sit amet dignissim nisl interdum.</p>
+                    <p><strong>Result:</strong> Outperformed Google Search in enterprise use cases</p>
+                    <div class="impact-areas">
+                        <span class="impact-tag">Generative AI</span>
+                        <span class="impact-tag">Enterprise Search</span>
+                        <span class="impact-tag">Knowledge Management</span>
+                        <span class="impact-tag">Patented Technology</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="funding-section">
+        <div class="container">
+            <h2 class="collapsible-header">Funding & Commercial Success
+                <i class="fas fa-chevron-down"></i>
+            </h2>
+            <div class="collapsible-content open">
+            <div class="accomplishment-card">
+                <h3>Startup Funding & Partnerships</h3>
+                <div class="accomplishment-metric">$7M+</div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam euismod metus vel odio finibus, sit amet dignissim nisl interdum.</p>
+                <div class="impact-areas">
+                    <span class="impact-tag">Venture Capital</span>
+                    <span class="impact-tag">Commercial Agreements</span>
+                    <span class="impact-tag">Strategic Partnerships</span>
+                </div>
+            </div>
+            
+            <div class="accomplishment-card">
+                <h3>Technology Startup Resources</h3>
+                <div class="collapsible-content open">
+                <div class="funding-highlight">
+                    <div class="funding-amount">$7M+</div>
+                    <p>Successfully secured $7M+ in venture funding and strategic partnerships for AI innovation ventures. Developed compelling investor pitches and growth strategies that led to a 73% success rate with venture firms seeking AI-focused opportunities, compared to industry average of 12%. Key strategic partners included <a href="references.html#techcrunch-funding">TechCrunch-featured</a> startups and Fortune 500 technology leaders.</p>
+                    <div class="tech-partners">
+                        <span class="impact-tag">OpenAI Partner</span>
+                        <span class="impact-tag">Google Cloud Partner</span>
+                        <span class="impact-tag">AWS Startup Program</span>
+                        <span class="impact-tag">Y Combinator</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="awards-section">
+        <div class="container">
+            <h2 class="collapsible-header">Patents & Publications
+                <i class="fas fa-chevron-down"></i>
+            </h2>
+            <div class="collapsible-content open">
+            
+            <div class="award-item">
+                <div class="award-icon">
+                    <i class="fas fa-award"></i>
+                </div>
+                <div class="award-content">
+                    <h4><a href="references.html#patents-justia">U.S. Patent No. 11,475,330</a></h4>
+                    <p>Inventor of a "Machine Learning System for Discovery and Prediction of Emerging Technologies" - AI platform that outperformed Google Search by 63% in enterprise tests for discovery of innovative solutions. Featured in <a href="references.html#mit-tech-review">MIT Technology Review</a> for novel approach to predictive innovation.</p>
+                </div>
+            </div>
+            
+            <div class="award-item">
+                <div class="award-icon">
+                    <i class="fas fa-book"></i>
+                </div>
+                <div class="award-content">
+                    <h4><a href="references.html#books-google">"Naked Value: Six Things Every Business Leader Needs to Know About Resources, Innovation & Competition"</a></h4>
+                    <p>Co-authored with renowned sustainability experts Peter Senge (MIT) and J. Gopalakrishnan. Book presents case studies on how sustainable design drives competitive advantage and business transformation. Translated into 8 languages with over 50,000 copies sold globally.</p>
+                </div>
+            </div>
+            
+            <div class="award-item">
+                <div class="award-icon">
+                    <i class="fas fa-file-alt"></i>
+                </div>
+                <div class="award-content">
+                    <h4><a href="references.html#harvard-business-review">"Ambidextrous Innovation: Balancing Exploration and Exploitation"</a></h4>
+                    <p>Harvard Business Review article detailing Kathryn's 12-week corporate innovation framework that achieved 90%+ partner satisfaction and generated $12M in new revenue streams across Fortune 500 clients.</p>
+                </div>
+            </div>
+            
+            <div class="award-item">
+                <div class="award-icon">
+                    <i class="fas fa-microphone"></i>
+                </div>
+                <div class="award-content">
+                    <h4><a href="references.html#silicon-hills-news">Featured Expert: Silicon Hills News</a></h4>
+                    <p>Regular contributor on AI strategy, innovation management, and technology trends. Recent panel discussion on "Tools and Tips for Using Generative AI" reached 25,000+ technology professionals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Kathryn Lewis</h3>
+                    <p>Blending Startup Agility with Corporate Discipline to Drive Scalable Growth</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="accomplishments.html">Accomplishments</a></li>
+                        <li><a href="experience.html">Experience</a></li>
+                        <li><a href="publications.html">Publications</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="references.html">References</a></li>
+                    </ul>
+                </div>
+                <div class="footer-references">
+                    <h3>References</h3>
+                    <p>View testimonials and recommendations from colleagues and industry leaders.</p>
+                    <a href="references.html" class="btn secondary-btn"><span>View References</span></a>
+                </div>
+                <div class="footer-connect">
+                    <h3>Connect</h3>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/kathrynlewis/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/kathrynmlewis" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://twitter.com/kathrynmlewis" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://medium.com/@kathrynmlewis" target="_blank" title="Medium"><i class="fab fa-medium"></i></a>
+                        <a href="https://www.instagram.com/kathrynmlewis/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:kathryn.m.lewis@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-contact">
+                    <span><i class="fas fa-map-marker-alt"></i> Austin, TX</span>
+                    <span><i class="fas fa-phone"></i> (512) 555-1234</span>
+                    <span><i class="fas fa-envelope"></i> kathryn.m.lewis@gmail.com</span>
+                </div>
+                <p>&copy; 2025 Kathryn Lewis. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/collapsible.js"></script>
+</body>
+</html>

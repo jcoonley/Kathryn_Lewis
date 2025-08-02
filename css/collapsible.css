@@ -1,0 +1,69 @@
+/* Collapsible section styles */
+.collapsible-header {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    transition: all 0.3s ease;
+    margin-bottom: 15px;
+    padding-right: 30px;
+}
+
+.collapsible-header i {
+    position: absolute;
+    right: 0;
+    font-size: 0.8em;
+    color: var(--primary);
+    background-color: var(--bg-secondary);
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px var(--shadow);
+}
+
+.collapsible-header.active i {
+    transform: rotate(180deg);
+    background-color: var(--primary);
+    color: white;
+}
+
+.collapsible-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+    opacity: 0;
+}
+
+.collapsible-content.open {
+    max-height: 2000px; /* Large enough to accommodate content */
+    opacity: 1;
+    margin-bottom: 30px;
+}
+
+/* Add subtle animation to h1 when collapsed/expanded */
+.collapsible-header:hover {
+    color: var(--primary);
+}
+
+.collapsible-header:hover i {
+    background-color: var(--primary);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px var(--shadow);
+}
+
+/* Section transitions */
+section {
+    transition: padding 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .collapsible-header {
+        padding-right: 40px;
+    }
+}
